@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon Detail - Circular Sponsor Logos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-100">
+  <div style="max-width: 390px; margin: 0 auto; min-height: 100vh;">
+    <div class="bg-white min-h-full">
+      <!-- Header -->
+      <header class="flex items-center justify-between border-b border-zinc-200 bg-white/95 px-4 py-3 pt-12">
+        <button class="flex h-9 w-9 items-center justify-center rounded-full bg-zinc-100 text-zinc-600">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+        <h1 class="text-lg font-semibold text-zinc-900">X-Hackathon 2025</h1>
+        <div class="w-9"></div>
+      </header>
+
+      <main class="px-4 py-5 pb-24">
+        <!-- Hackathon Info -->
+        <div class="rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 to-white p-4 text-center shadow-sm">
+          <div class="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-500 text-white shadow">
+            <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path d="M8 21h8"/><path d="M12 15V3"/>
+            </svg>
+          </div>
+          <h2 class="text-xl font-semibold text-zinc-900">X-Hackathon 2025</h2>
+          <p class="mt-1 text-sm text-zinc-500">2025年3月15-17日</p>
+          <p class="text-sm text-zinc-500">北京·中关村</p>
+        </div>
+
+        <!-- 算力赞助商 - 圆形logo横向滚动栏 -->
+        <section class="mt-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">⚡</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">算力赞助商</p>
+          </div>
+          <div class="rounded-2xl border border-zinc-200 bg-gradient-to-br from-violet-50/50 to-indigo-50/50 p-4">
+            <p class="text-xs text-zinc-500 mb-4">以下赞助商为本次黑客松提供算力支持</p>
+            <!-- 横向滚动的圆形logo栏 -->
+            <div class="flex gap-4 overflow-x-auto pb-2 -mx-1 px-1 scrollbar-hide">
+              <!-- MiniMax -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/minimax.jpg" alt="MiniMax" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    100万API
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">MiniMax</span>
+              </div>
+
+              <!-- DeepSeek -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/deepseek.jpeg" alt="DeepSeek" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    V3模型
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">DeepSeek</span>
+              </div>
+
+              <!-- 智谱AI -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/zhipu.jpg" alt="智谱AI" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    GLM-4
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">智谱AI</span>
+              </div>
+
+              <!-- Qodo -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/qodo.svg" alt="Qodo" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    $5,000
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">Qodo</span>
+              </div>
+
+              <!-- ModelScope -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/modelscope.png" alt="ModelScope" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    模型托管
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">ModelScope</span>
+              </div>
+
+              <!-- Youware -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <img src="public/sponsors/youware.jpg" alt="Youware" class="h-full w-full object-cover" />
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    Pro会员
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">Youware</span>
+              </div>
+
+              <!-- 阶跃星辰 (无logo，用emoji) -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <span class="text-3xl">⭐</span>
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    50万Token
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">阶跃星辰</span>
+              </div>
+
+              <!-- 百川智能 (无logo，用emoji) -->
+              <div class="flex flex-col items-center gap-2 shrink-0">
+                <div class="relative">
+                  <div class="h-16 w-16 rounded-full bg-white border-2 border-violet-200 shadow-md overflow-hidden flex items-center justify-center">
+                    <span class="text-3xl">🌊</span>
+                  </div>
+                  <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-500 px-1.5 py-0.5 text-[8px] font-medium text-white shadow">
+                    200万Token
+                  </div>
+                </div>
+                <span class="text-[11px] font-medium text-zinc-700 text-center max-w-[64px] truncate">百川智能</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 主要赞助商 -->
+        <section class="mt-6">
+          <p class="mb-3 text-xs uppercase tracking-widest text-zinc-400">💰 主要赞助商</p>
+          <div class="space-y-4">
+            <!-- 铂金赞助商 -->
+            <div>
+              <p class="mb-2 text-xs font-medium text-slate-700">💎 铂金赞助商</p>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="flex flex-col items-center justify-center rounded-xl border p-3 bg-gradient-to-r from-slate-100 to-slate-200 border-slate-300">
+                  <div class="h-10 flex items-center justify-center font-semibold text-slate-700">字节跳动</div>
+                  <span class="mt-0.5 text-[10px] font-medium text-slate-700">💰 ¥500,000</span>
+                </div>
+              </div>
+            </div>
+            <!-- 金牌赞助商 -->
+            <div>
+              <p class="mb-2 text-xs font-medium text-amber-700">🥇 金牌赞助商</p>
+              <div class="grid grid-cols-3 gap-2">
+                <div class="flex flex-col items-center justify-center rounded-xl border p-3 bg-gradient-to-r from-amber-50 to-yellow-100 border-amber-300">
+                  <div class="h-7 flex items-center justify-center text-xs font-semibold text-amber-700">腾讯</div>
+                  <span class="mt-0.5 text-[10px] font-medium text-amber-700">💰 ¥200,000</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 场地赞助商 -->
+        <section class="mt-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">🏢</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">场地赞助商</p>
+          </div>
+          <div class="rounded-2xl border border-teal-200 bg-gradient-to-br from-teal-50 to-cyan-50 p-4">
+            <div class="flex items-center gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-500 text-2xl text-white">
+                🏢
+              </div>
+              <div class="flex-1">
+                <h4 class="font-semibold text-teal-800">优客工场</h4>
+                <p class="text-sm text-teal-600">中关村创业大街·梦想实验室</p>
+              </div>
+            </div>
+            <div class="mt-3 flex items-center gap-2 text-sm text-teal-600">
+              <span>👥</span>
+              <span>可容纳 200 人</span>
+            </div>
+            <div class="mt-2 flex flex-wrap gap-1.5">
+              <span class="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] text-teal-700">WiFi</span>
+              <span class="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] text-teal-700">电源</span>
+              <span class="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] text-teal-700">茶歇</span>
+              <span class="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] text-teal-700">投影仪</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 奖品赞助商 -->
+        <section class="mt-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">🎁</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">奖品赞助商</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-xl border border-amber-200 bg-gradient-to-br from-amber-50 to-yellow-50 p-3">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xl">🍎</span>
+                <span class="font-semibold text-amber-800">苹果</span>
+              </div>
+              <div class="space-y-1">
+                <div class="flex items-center gap-1.5 text-xs text-amber-700">
+                  <span class="text-amber-400">•</span>
+                  <span>MacBook Pro M3</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-amber-700">
+                  <span class="text-amber-400">•</span>
+                  <span>iPad Pro</span>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-amber-200 text-xs font-medium text-amber-700">
+                💰 总价值 ¥50,000
+              </div>
+            </div>
+            <div class="rounded-xl border border-amber-200 bg-gradient-to-br from-amber-50 to-yellow-50 p-3">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xl">🎮</span>
+                <span class="font-semibold text-amber-800">索尼</span>
+              </div>
+              <div class="space-y-1">
+                <div class="flex items-center gap-1.5 text-xs text-amber-700">
+                  <span class="text-amber-400">•</span>
+                  <span>PS5 Pro</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-amber-700">
+                  <span class="text-amber-400">•</span>
+                  <span>WH-1000XM5</span>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-amber-200 text-xs font-medium text-amber-700">
+                💰 总价值 ¥35,000
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 媒体赞助商 -->
+        <section class="mt-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">📺</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">媒体赞助商</p>
+          </div>
+          <div class="rounded-2xl border border-pink-200 bg-gradient-to-br from-pink-50 to-rose-50 p-4">
+            <div class="grid grid-cols-2 gap-3">
+              <div class="flex items-center gap-3 rounded-xl bg-white/60 p-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-pink-500 text-xl text-white">
+                  📰
+                </div>
+                <div>
+                  <h4 class="font-medium text-pink-800">36氪</h4>
+                  <p class="text-[11px] text-pink-600">科技媒体</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl bg-white/60 p-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-pink-500 text-xl text-white">
+                  📺
+                </div>
+                <div>
+                  <h4 class="font-medium text-pink-800">B站</h4>
+                  <p class="text-[11px] text-pink-600">视频平台</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 工具赞助商 -->
+        <section class="mt-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">🛠️</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">工具赞助商</p>
+          </div>
+          <div class="rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-green-50 p-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between rounded-xl bg-white/60 p-3">
+                <div class="flex items-center gap-3">
+                  <span class="text-xl">🐙</span>
+                  <div>
+                    <h4 class="font-medium text-emerald-800">GitHub</h4>
+                    <p class="text-[11px] text-emerald-600">代码托管</p>
+                  </div>
+                </div>
+                <span class="rounded-full bg-emerald-100 px-2 py-1 text-[10px] font-medium text-emerald-700">
+                  Pro×100
+                </span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl bg-white/60 p-3">
+                <div class="flex items-center gap-3">
+                  <span class="text-xl">▲</span>
+                  <div>
+                    <h4 class="font-medium text-emerald-800">Vercel</h4>
+                    <p class="text-[11px] text-emerald-600">部署平台</p>
+                  </div>
+                </div>
+                <span class="rounded-full bg-emerald-100 px-2 py-1 text-[10px] font-medium text-emerald-700">
+                  Pro免费3月
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 参与者 -->
+        <section class="mt-6">
+          <div class="mb-3 flex items-center justify-between">
+            <p class="text-xs uppercase tracking-widest text-zinc-400">参与者 (4)</p>
+          </div>
+          <div class="grid grid-cols-4 gap-3">
+            <button class="flex flex-col items-center gap-1 rounded-xl p-2 transition active:bg-zinc-100">
+              <img src="https://i.pravatar.cc/150?u=zhangming" alt="张明" class="h-12 w-12 rounded-full border-2 border-white object-cover shadow" />
+              <span class="line-clamp-1 text-xs font-medium text-zinc-700">张明</span>
+              <span class="text-[10px] text-zinc-400">后端</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 rounded-xl p-2 transition active:bg-zinc-100">
+              <img src="https://i.pravatar.cc/150?u=lihua" alt="李华" class="h-12 w-12 rounded-full border-2 border-white object-cover shadow" />
+              <span class="line-clamp-1 text-xs font-medium text-zinc-700">李华</span>
+              <span class="text-[10px] text-zinc-400">前端</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 rounded-xl p-2 transition active:bg-zinc-100">
+              <img src="https://i.pravatar.cc/150?u=wangfang" alt="王芳" class="h-12 w-12 rounded-full border-2 border-white object-cover shadow" />
+              <span class="line-clamp-1 text-xs font-medium text-zinc-700">王芳</span>
+              <span class="text-[10px] text-zinc-400">设计</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 rounded-xl p-2 transition active:bg-zinc-100">
+              <img src="https://i.pravatar.cc/150?u=chenjie" alt="陈杰" class="h-12 w-12 rounded-full border-2 border-white object-cover shadow" />
+              <span class="line-clamp-1 text-xs font-medium text-zinc-700">陈杰</span>
+              <span class="text-[10px] text-zinc-400">产品</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 参与项目 -->
+        <section class="mt-6">
+          <p class="mb-3 text-xs uppercase tracking-widest text-zinc-400">参与项目 (1)</p>
+          <div class="space-y-3">
+            <button class="flex w-full items-center justify-between rounded-xl border border-zinc-200 bg-white p-3 text-left shadow-sm transition active:bg-zinc-50">
+              <div>
+                <h4 class="font-medium text-zinc-900">MindFocus</h4>
+                <p class="mt-0.5 line-clamp-1 text-xs text-zinc-500">基于脑波反馈的专注力训练工具</p>
+              </div>
+              <span class="rounded-full border px-2 py-0.5 text-xs bg-amber-100 text-amber-600 border-amber-200">
+                Demo
+              </span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

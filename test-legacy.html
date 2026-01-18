@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Detail - Dev Tools Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100">
+  <div style="max-width: 390px; margin: 0 auto; height: 100vh; position: relative; overflow-y: auto;">
+    <!-- Project Detail with Dev Tools -->
+    <div class="bg-white min-h-full">
+      <!-- Header Image -->
+      <div class="relative h-56">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=800&fit=crop" class="h-full w-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <button class="absolute top-12 left-4 rounded-full bg-white/90 p-2 shadow">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+        <div class="absolute bottom-4 left-4 right-4">
+          <h1 class="text-2xl font-bold text-white">MindFocus</h1>
+          <p class="mt-1 text-sm text-white/80">X-Hackathon 2025</p>
+        </div>
+      </div>
+
+      <div class="px-4 py-5">
+        <!-- Stage Progress -->
+        <div class="mb-5 rounded-2xl border border-zinc-200 bg-white p-4 shadow-sm">
+          <div class="flex items-center justify-between mb-1.5">
+            <div class="flex items-center gap-1.5">
+              <span class="text-lg">🔧</span>
+              <span class="text-sm font-medium text-zinc-700">Demo</span>
+            </div>
+            <span class="text-xs text-zinc-400">67%</span>
+          </div>
+          <div class="h-2 w-full rounded-full bg-amber-100 overflow-hidden">
+            <div class="h-full rounded-full bg-amber-500" style="width: 67%"></div>
+          </div>
+        </div>
+
+        <!-- Tags -->
+        <div class="flex flex-wrap gap-1.5 mb-5">
+          <span class="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs text-zinc-600">BCI</span>
+          <span class="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs text-zinc-600">健康</span>
+          <span class="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs text-zinc-600">AI</span>
+        </div>
+
+        <!-- Description -->
+        <section class="mb-5">
+          <p class="mb-2 text-xs uppercase tracking-widest text-zinc-400">项目简介</p>
+          <p class="text-sm leading-relaxed text-zinc-600">基于脑波反馈的专注力训练，进入深度工作状态</p>
+        </section>
+
+        <!-- Problem -->
+        <section class="mb-5">
+          <p class="mb-2 text-xs uppercase tracking-widest text-zinc-400">解决的问题</p>
+          <p class="text-sm leading-relaxed text-zinc-600">现代人注意力分散严重，难以进入深度工作状态。</p>
+        </section>
+
+        <!-- Solution -->
+        <section class="mb-5">
+          <p class="mb-2 text-xs uppercase tracking-widest text-zinc-400">解决方案</p>
+          <p class="text-sm leading-relaxed text-zinc-600">通过脑波传感器实时监测用户注意力状态，提供个性化的专注力训练方案。</p>
+        </section>
+
+        <!-- Team Members -->
+        <section class="mb-5">
+          <p class="mb-3 text-xs uppercase tracking-widest text-zinc-400">团队成员 (4)</p>
+          <div class="flex flex-wrap gap-3">
+            <div class="flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2">
+              <img src="https://i.pravatar.cc/150?u=1" class="h-9 w-9 rounded-full object-cover" />
+              <div class="text-left">
+                <p class="text-sm font-medium text-zinc-900">张明</p>
+                <p class="text-xs text-zinc-400">后端</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2">
+              <img src="https://i.pravatar.cc/150?u=2" class="h-9 w-9 rounded-full object-cover" />
+              <div class="text-left">
+                <p class="text-sm font-medium text-zinc-900">李华</p>
+                <p class="text-xs text-zinc-400">前端</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ✨ NEW: Vibe Coding Tools Section -->
+        <section class="mb-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">🛠️</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">开发工具</p>
+          </div>
+          <div class="rounded-2xl border border-zinc-200 bg-gradient-to-br from-indigo-50/50 to-purple-50/50 p-4">
+            <p class="text-xs text-zinc-500 mb-3">这个项目使用以下 Vibe Coding 工具开发</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-purple-50 text-purple-700 border border-purple-200">
+                <span>⚡</span>
+                Cursor
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-pink-50 text-pink-700 border border-pink-200">
+                <span>🎨</span>
+                Figma
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-orange-50 text-orange-700 border border-orange-200">
+                <span>🟠</span>
+                Claude Code
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- More tools example -->
+        <section class="mb-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-base">🛠️</span>
+            <p class="text-xs uppercase tracking-widest text-zinc-400">更多工具示例</p>
+          </div>
+          <div class="rounded-2xl border border-zinc-200 bg-gradient-to-br from-indigo-50/50 to-purple-50/50 p-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-rose-50 text-rose-700 border border-rose-200">
+                <span>✨</span>
+                Youware
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-blue-50 text-blue-700 border border-blue-200">
+                <span>💎</span>
+                Gemini
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span>🤖</span>
+                AI Studio
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-amber-50 text-amber-700 border border-amber-200">
+                <span>⚡</span>
+                秒哒
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-teal-50 text-teal-700 border border-teal-200">
+                <span>🫘</span>
+                豆包应用
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-indigo-50 text-indigo-700 border border-indigo-200">
+                <span>🔧</span>
+                Trae
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-cyan-50 text-cyan-700 border border-cyan-200">
+                <span>🌟</span>
+                Kiro
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-sky-50 text-sky-700 border border-sky-200">
+                <span>🏄</span>
+                Windsurf
+              </span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
